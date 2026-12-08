@@ -1,64 +1,44 @@
-# section information
 section:
   name: Projets
   id: projects
   enable: true
   weight: 3
   showOnNavbar: true
-  # Can optionally hide the title in sections
-  # hideTitle: true
-
-# filter buttons
 buttons:
-- name: Tout
-  filter: "all"
+- name: Tous
+  filter: all
 - name: NLP
-  filter: "nlp"
-- name: Machine Learning
-  filter: "machine-learning"
+  filter: nlp
+- name: Apprentissage automatique
+  filter: machine-learning
 - name: MLOps
-  filter: "mlops"
-
-# your projects
+  filter: mlops
 projects:
 - name: Prédicteur de sécurité automobile
   logo: /images/sections/projects/mlflow.jpeg
-  role: Creator
-  timeline: "Jun 2024 - Jul 2024"
-  repo: https://github.com/burna680/MLFlow_demo # If your project is a public repo on GitHub, then provide this link. it will show star count.
-  #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: Ce projet met en œuvre un pipeline d'entrainement pour un modèle de machine learning scikit-learn en utilisant Python.
-  tags: ["machine-learning", "mlops"]
-
-- name: LTSM stock forecasting
+  role: Créateur
+  timeline: Juin 2024 - Juil. 2024
+  repo: https://github.com/burna680/MLFlow_demo
+  summary: Un pipeline MLOps pour un modèle d’apprentissage automatique scikit-learn, implémenté en Python.
+  tags:
+  - machine-learning
+  - mlops
+- name: Interface de prévision des cours boursiers
   logo: /images/sections/projects/stocks.png
-  role: Creator
-  timeline: "Jul 2024 - Aug 2024"
-  repo: https://burna680ltsmforecasting.streamlit.app/
-  #url: ""
-  summary: Une implémentation complète et personnalisable de prévision des actions utilisant des modèles LSTM.
-  tags: ["forecasting", "machine-learning"]
-
-# - name: A sample academic paper
-#   role: Team Lead
-#   timeline: "Jan 2017 - Nov 2017"
-#   url: "https://www.example.com"
-#   summary: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eius reprehenderit animi suscipit autem eligendi esse amet aliquid error eum. Accusantium distinctio soluta aliquid quas placeat modi suscipit eligendi nisi.
-#   tags: ["academic","iot"]
-
-# - name: Nocode
-#   logo: /images/sections/projects/no-code.png
-#   role: Nothing
-#   timeline: "Oct 2019 - Dec 2019"
-#   repo: https://github.com/kelseyhightower/nocode
-#   #url: ""
-#   summary: The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-#   tags: ["hobby", "fun"]
-
-- name: Chatbot
+  role: Créateur
+  timeline: Juin 2024 - Juil. 2024
+  summary: Une interface Streamlit de prévision des cours boursiers avec des modèles LSTM, TensorFlow
+    et des données historiques obtenues via l’API yfinance.
+  tags:
+  - forecasting
+  - machine-learning
+  url: https://burna680ltsmforecasting.streamlit.app/
+- name: Chatbot conversationnel avec RAG
   logo: /images/sections/projects/chatbot.png
-  role: Owner
-  timeline: "Aug 2024 - Sept 2024"
-  # repo: https://github.com/hossainemruz/toha
-  summary: Un chatbot conversationnel utilisant Meta-Llama-3-8B comme modèle de base, intégré avec Langchain et LlamaIndex pour améliorer la récupération de données et l'interaction.
-  tags: ["nlp","chatbot"]
+  role: Créateur
+  timeline: Juil. 2024 - Sept. 2024
+  summary: Un chatbot de génération augmentée par récupération (RAG) avec Meta-Llama-3-8B, LangChain,
+    LlamaIndex et DeepLake pour récupérer des informations contextuelles à partir des données du projet.
+  tags:
+  - nlp
+  - chatbot

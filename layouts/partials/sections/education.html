@@ -1,0 +1,35 @@
+{{- $sectionID := .section.id | default (urlize .section.name) -}}
+<section class="container-fluid anchor pb-5 education-section" id="{{ $sectionID }}" aria-labelledby="{{ $sectionID }}-heading">
+  <h2 class="text-center section-heading{{ if .section.hideTitle }} visually-hidden{{ end }}" id="{{ $sectionID }}-heading">{{ .section.name }}</h2>
+  <div class="container">
+    <table class="education-info-table" role="presentation">
+      <tbody>
+        {{ $count := len .degrees }}
+        {{ range .degrees }}
+          <tr>
+            <td class="icon" aria-hidden="true">
+              {{ if gt $count 1 }}<div class="hline"></div>{{ end }}
+              <div class="icon-holder">{{ partial "helpers/icon.html" (dict "name" (printf "fas %s" .icon) "class" "education-icon") }}</div>
+            </td>
+            <td class="line" aria-hidden="true"><div></div></td>
+            <td class="details">
+              <article class="degree-info card">
+                {{ with .institution.logo }}
+                  <div class="logo-holder">{{ partial "helpers/image.html" (dict "src" . "width" 48 "class" "company-logo light-logo" "alt" "") }}</div>
+                {{ end }}
+                <h3 class="institution-name">{{ if .institution.url }}<a href="{{ .institution.url }}" target="_blank" rel="noopener noreferrer">{{ .institution.name }}</a>{{ else }}{{ .institution.name }}{{ end }}</h3>
+                <p class="degree-name">{{ .name }}</p>
+                {{ with .extracurricularActivities }}
+                  <div class="extracurricular-activities">
+                    <p class="text-heading"><strong>{{ i18n "extracurricular_activities" }}</strong></p>
+                    <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+                  </div>
+                {{ end }}
+              </article>
+            </td>
+          </tr>
+        {{ end }}
+      </tbody>
+    </table>
+  </div>
+</section>

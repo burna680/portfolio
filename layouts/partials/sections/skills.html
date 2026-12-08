@@ -1,0 +1,19 @@
+{{- $sectionID := .section.id | default (urlize .section.name) -}}
+<section class="container-fluid anchor pb-5 skills-section" id="{{ $sectionID }}" aria-labelledby="{{ $sectionID }}-heading" data-filter-group="skills">
+  <h2 class="text-center section-heading{{ if .section.hideTitle }} visually-hidden{{ end }}" id="{{ $sectionID }}-heading">{{ .section.name }}</h2>
+  {{ if .section.filter }}
+    <div class="container ms-auto text-center">
+      <div class="btn-group flex-wrap filter-buttons" role="group" aria-label="{{ .section.name }}">
+        {{ range .buttons }}
+          <button type="button" class="btn btn-dark skill-filtr-control" data-filter="{{ .filter }}" aria-pressed="{{ if eq .filter "all" }}true{{ else }}false{{ end }}" aria-controls="{{ $sectionID }}-cards">{{ .name }}</button>
+        {{ end }}
+      </div>
+      <p class="visually-hidden" data-filter-status aria-live="polite" aria-atomic="true"></p>
+    </div>
+  {{ end }}
+  <div class="container d-flex-block filtr-skills">
+    <div class="row" id="{{ $sectionID }}-cards">
+      {{ range .skills }}{{ partial "cards/skill.html" . }}{{ end }}
+    </div>
+  </div>
+</section>

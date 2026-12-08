@@ -1,0 +1,13 @@
+<div class="card-head d-flex align-items-start">
+  {{ with .logo }}
+    {{ partial "helpers/image.html" (dict "src" . "width" 24 "class" "card-img-xs" "alt" "") }}
+  {{ else }}
+    {{ with .icon }}{{ partial "helpers/icon.html" (dict "name" . "class" "card-img-xs") }}{{ end }}
+  {{ end }}
+  <h3 class="card-title">
+    {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+  </h3>
+</div>
+{{ with .summary }}
+  <div class="card-body pt-1 pb-1"><div class="card-text">{{ . | markdownify }}</div></div>
+{{ end }}

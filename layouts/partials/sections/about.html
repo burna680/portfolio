@@ -1,0 +1,41 @@
+{{- $sectionID := .section.id | default (urlize .section.name) -}}
+{{- $author := (index hugo.Data site.Language.Lang).author -}}
+<section class="container anchor p-lg-5 about-section" id="{{ $sectionID }}" aria-labelledby="{{ $sectionID }}-heading">
+  <h2 class="text-center section-heading{{ if .section.hideTitle }} visually-hidden{{ end }}" id="{{ $sectionID }}-heading">{{ .section.name }}</h2>
+  <div class="row pt-sm-2 pt-md-4 align-self-center">
+    <div class="{{ if .badges }}col-sm-6{{ else }}col-sm-12{{ end }}">
+      <h3 class="p-1 about-name">{{ $author.name }}</h3>
+      {{ with .designation }}
+        <p class="p-1 about-designation">
+          {{ . }}
+          {{ with $.company }}
+            {{ i18n "at" }}
+            {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+          {{ end }}
+        </p>
+      {{ end }}
+      <div class="p-1 about-summary">{{ .summary | markdownify }}</div>
+      {{ with .socialLinks }}
+        <ul class="social-link d-flex">
+          {{ range . }}
+            <li>
+              <a href="{{ .url }}" aria-label="{{ .name }}" target="_blank" rel="noopener noreferrer">
+                {{ partial "helpers/icon.html" (dict "name" .icon "class" "social-icon") }}
+              </a>
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
+      {{ range .resourceLinks }}
+        <a class="btn btn-dark resume-link" href="{{ .url | relURL }}" data-resume download="{{ printf "Lucas-Burna-CV-%s.pdf" (upper site.Language.Lang) }}">{{ .title }}</a>
+      {{ end }}
+    </div>
+    {{ with .badges }}
+      <div class="col-sm-6 pt-5 ps-md-4 ps-sm-3 pt-sm-0">
+        <div class="row soft-skill-badges">
+          {{ range . }}{{ partial "misc/badge.html" . }}{{ end }}
+        </div>
+      </div>
+    {{ end }}
+  </div>
+</section>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}" data-theme="light">
+<head>{{ partial "header.html" . }}</head>
+<body data-theme="light">
+<a class="skip-link" href="#main-content">{{ i18n "skip_content" }}</a>
+{{ partial "navigators/navbar.html" . }}
+<main id="main-content" class="container not-found" tabindex="-1">
+<h1>404</h1><p>{{ i18n "page_missing" }}</p>
+<a class="btn btn-dark" href="{{ site.Home.RelPermalink }}">{{ i18n "home" }}</a>
+</main>
+{{ partial "footer.html" . }}
+{{ partial "helpers/script-bundle.html" . }}
+</body></html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang }}" data-theme="light">
+<head>{{ partial "header.html" . }}</head>
+<body data-theme="light">
+  <a class="skip-link" href="#main-content">{{ i18n "skip_content" }}</a>
+  {{ partial "navigators/navbar.html" . }}
+  <main id="main-content" tabindex="-1">
+    {{ partial "sections/home.html" . }}
+    {{ $background := "bg-primary" }}
+    {{ range sort (index hugo.Data site.Language.Lang).sections "section.weight" }}
+      {{ if .section.enable }}
+        <div class="container-fluid section-holder d-flex {{ $background }}">
+          {{ partial (printf "sections/%s.html" .section.id) . }}
+        </div>
+        {{ $background = cond (eq $background "bg-primary") "bg-secondary" "bg-primary" }}
+      {{ end }}
+    {{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+  {{ partial "helpers/script-bundle.html" . }}
+</body>
+</html>

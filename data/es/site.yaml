@@ -1,29 +1,3 @@
-# Copyright Notice
-copyright: © 2025 Copyright.
-
-# A disclaimer notice for the footer. Make sure you have set "params.footer.disclaimer.enable: true" in your `config.yaml` file.
-disclaimer: "Este tema tiene licencia MIT. Por lo tanto, se puede usar con fines no comerciales, comerciales o privados.
-Puedes modificar o distribuir el tema sin necesidad de obtener permiso del autor del tema.
-Sin embargo, el autor del tema no ofrece ninguna garantía ni asume responsabilidad por cualquier problema relacionado con el tema."
-
-# Meta description for your site.  This will help the search engines to find your site.
-description: "Machine Learning Engineer: Trayectoria y proyectos | Lucas Burna"
-
-# specify the list of custom menus that you want to show in the top navbar.
-# they will be separated by a divider from the main menus.
-customMenus:
-# - name: Docs
-#   url: https://toha-guides.netlify.app/posts/
-#   # specify whether to hide the menu item from top navbar or not.
-#   hideFromNavbar: false
-#   # specify whether to show the menu item in footer or not.
-#   # if you set it to true, make sure you have set `footer.navigation.customMenus: true` in your config.yaml
-#   showOnFooter: false
-
-# Specify OpenGraph Headers
-openGraph:
-  title: Lucas Burna
-  type: website
-  description: Portfolio.
-  image: images/author/avatar.png
-  url: https://burna680.github.io/portfolio/es
+copyright: © 2026 Lucas Burna.
+description: Lucas Burna, científico de datos e ingeniero en Machine Learning. Experiencia y proyectos
+  en visión por computadora, OCR, NLP y MLOps.

@@ -1,0 +1,38 @@
+{{- $projectURL := .repo | default .url -}}
+<div class="col-12 col-md-6 col-lg-4 p-2 filtr-item" data-categories="{{ with .tags }}{{ delimit . " " }}{{ end }}">
+  <article class="card mt-1 project-card">
+    {{ with .image }}
+      <div class="card-head">{{ partial "helpers/image.html" (dict "src" . "width" 500 "class" "card-img-top" "alt" $.name) }}</div>
+    {{ end }}
+    <div class="card-header">
+      <div class="d-flex align-items-start">
+        {{ with .logo }}
+          {{ if hasPrefix . "fa" }}
+            {{ partial "helpers/icon.html" (dict "name" . "class" "card-img-xs") }}
+          {{ else }}
+            {{ partial "helpers/image.html" (dict "src" . "width" 24 "class" "card-img-xs" "alt" "") }}
+          {{ end }}
+        {{ end }}
+        <h3 class="card-title mb-0">
+          {{ if $projectURL }}<a href="{{ $projectURL }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+        </h3>
+      </div>
+      <div class="sub-title project-meta"><span>{{ .role }}</span><span>{{ .timeline }}</span></div>
+    </div>
+    <div class="card-body pt-1 pb-2">
+      <div class="project-summary">{{ .summary | markdownify }}</div>
+      <div class="project-card-footer">
+        {{ with .tags }}
+          <div class="project-tags-holder">
+            {{ range . }}<span class="badge text-bg-info">{{ . }}</span>{{ end }}
+          </div>
+        {{ end }}
+        {{ if $projectURL }}
+          <div class="project-btn-holder">
+            <a class="btn btn-outline-info btn-sm" href="{{ $projectURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ printf "%s: %s" (i18n "project_details") .name }}">{{ i18n "project_details" }}</a>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </article>
+</div>

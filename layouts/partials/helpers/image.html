@@ -1,0 +1,11 @@
+{{- with .src -}}
+  {{- $img := resources.Get (strings.TrimPrefix "/" .) -}}
+  {{- if not $img -}}{{ errorf "Missing image: %s" . }}{{- end -}}
+  {{- $width := $.width | default 48 -}}
+  {{- $height := $width -}}
+  {{- if ne $img.MediaType.SubType "svg" -}}
+    {{- $img = $img.Fit (printf "%dx%d webp q82" (mul $width 2) (mul $width 2)) -}}
+    {{- $height = math.Round (mul (float $width) (div (float $img.Height) (float $img.Width))) -}}
+  {{- end -}}
+  <img src="{{ $img.RelPermalink }}" width="{{ $width }}" height="{{ $height }}" class="{{ $.class }}" alt="{{ $.alt | default "" }}" loading="{{ $.loading | default "lazy" }}" decoding="async">
+{{- end -}}

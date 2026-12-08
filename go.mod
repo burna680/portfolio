@@ -1,9 +1,5 @@
-module github.com/burna680/burna680.github.io
+module github.com/burna680/portfolio
 
 go 1.21
 
-require github.com/hugo-toha/toha/v4 v4.7.0 // indirect
-
-// replace(
-//     github.com/hugo-toha/toha/v4 => ../toha
-// )
+require github.com/hugo-toha/toha/v4 v4.17.0

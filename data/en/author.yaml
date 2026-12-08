@@ -1,18 +1,18 @@
-# some information about you
-name: "Lucas Burna"
-nickname: "Lucas"
-# greeting message before your name. it will default to "Hi! I am" if not provided
-greeting: "Hi, I am"
-image: "images/author/avatar.png"
-# give your some contact information. they will be used in the footer
+name: Lucas Burna
+nickname: Lucas
+greeting: Hi, I am
+image: images/author/avatar.png
 contactInfo:
-  email: "burna680@gmail.com"
-  # phone: "+0123456789"
+  email: burna680@gmail.com
   github: burna680
   linkedin: lucas-burna
-  # researchgate: john-doe
-
-# some summary about what you do
 summary:
-  - I am a Machine Learning Engineer
-  - I love AI
+- I am a Data Scientist and Machine Learning Engineer
+- I build computer vision and OCR pipelines
+- I work on data quality and MLOps
+
+typing:
+  prefix: I am a
+  roles:
+  - data scientist
+  - machine learning engineer

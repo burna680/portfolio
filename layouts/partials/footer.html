@@ -1,0 +1,21 @@
+{{ $data := index hugo.Data site.Language.Lang }}
+<footer id="footer" class="container-fluid footer pb-3">
+  <div class="container pt-5">
+    <div class="row text-start">
+      <div class="col-md-4 col-sm-12">
+        <h2 class="footer-heading">{{ i18n "navigation" }}</h2>
+        <ul>{{ range sort $data.sections "section.weight" }}<li><a href="{{ site.Home.RelPermalink }}#{{ .section.id }}">{{ .section.name }}</a></li>{{ end }}</ul>
+      </div>
+      <div class="col-md-6 col-sm-12">
+        <h2 class="footer-heading">{{ i18n "contact_me" }}</h2>
+        <ul>
+          <li><a href="mailto:{{ $data.author.contactInfo.email }}">{{ partial "helpers/icon.html" (dict "name" "fas fa-envelope") }} {{ $data.author.contactInfo.email }}</a></li>
+          <li><a href="https://github.com/{{ $data.author.contactInfo.github }}">{{ partial "helpers/icon.html" (dict "name" "fab fa-github") }} {{ $data.author.contactInfo.github }}</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ $data.author.contactInfo.linkedin }}">{{ partial "helpers/icon.html" (dict "name" "fab fa-linkedin") }} {{ $data.author.name }}</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="footer-credits"><a href="https://github.com/hugo-themes/toha">Toha</a><span>{{ $data.site.copyright }}</span><a href="https://gohugo.io/">{{ i18n "hugoAttributionText" }} Hugo</a></div>
+  </div>
+</footer>

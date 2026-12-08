@@ -1,0 +1,17 @@
+<div class="col-12 col-lg-6 p-2">
+  <article class="card mt-3 accomplishment-card">
+    <div class="card-header">
+      <h3 class="card-title mb-0">{{ .name }}</h3>
+      <div class="sub-title">
+        <span>{{ if .organization.url }}<a href="{{ .organization.url }}" target="_blank" rel="noopener noreferrer">{{ .organization.name }}</a>{{ else }}{{ .organization.name }}{{ end }}</span>
+        <span class="ms-2">{{ .timeline }}</span>
+      </div>
+    </div>
+    <div class="card-body">{{ .courseOverview | markdownify }}</div>
+    {{ with .certificateURL }}
+      <div class="card-footer">
+        <a class="btn btn-outline-info ms-1 ps-2 mb-2" href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="{{ printf "%s: %s" (i18n "view_certificate") $.name }}">{{ i18n "view_certificate" }}</a>
+      </div>
+    {{ end }}
+  </article>
+</div>

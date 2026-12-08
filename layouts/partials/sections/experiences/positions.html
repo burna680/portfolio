@@ -1,0 +1,27 @@
+<article class="col-10 col-lg-8 experience-entry">
+  <div class="experience-entry-heading">
+    {{ with .company.logo }}
+      <div class="logo-holder">
+        {{ partial "helpers/image.html" (dict "src" . "width" 48 "class" "company-logo light-logo" "alt" "") }}
+        {{ with $.company.darkLogo }}{{ partial "helpers/image.html" (dict "src" . "width" 48 "class" "company-logo dark-logo" "alt" "") }}{{ end }}
+      </div>
+    {{ end }}
+    <div class="company-heading">
+      <h3>{{ if .company.url }}<a href="{{ .company.url }}" target="_blank" rel="noopener noreferrer">{{ .company.name }}</a>{{ else }}{{ .company.name }}{{ end }}</h3>
+    </div>
+    {{ with .company.location }}<p class="text-muted experience-location">{{ partial "helpers/icon.html" (dict "name" "fas fa-location-dot" "class" "location-icon") }} {{ . }}</p>{{ end }}
+    {{ with .company.overview }}<div class="company-overview">{{ . | markdownify }}</div>{{ end }}
+  </div>
+  <div class="positions">
+    {{ range .positions }}
+      <div class="company-heading position-heading">
+        <p class="designation">{{ .designation }}</p>
+        <p class="text-muted position-dates">{{ .start }} - {{ .end | default (i18n "present") }}</p>
+      </div>
+      {{ with .responsibilities }}
+        <p class="text-heading responsibilities-label"><strong>{{ i18n "responsibilities" }}</strong></p>
+        <ul class="justify-content-around">{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+      {{ end }}
+    {{ end }}
+  </div>
+</article>

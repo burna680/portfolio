@@ -1,0 +1,27 @@
+{{ $sections := sort (index hugo.Data site.Language.Lang).sections "section.weight" }}
+<nav class="navbar navbar-expand-xl top-navbar shadow" id="top-navbar" aria-label="{{ i18n "navigation" }}">
+  <div class="container">
+    <a class="navbar-brand" href="{{ site.Home.RelPermalink }}#home">{{ partial "helpers/image.html" (dict "src" "images/site/logo.png" "width" 32 "alt" "" "loading" "eager") }}{{ site.Title }}</a>
+    <button class="navbar-toggler" id="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#top-nav-items" aria-controls="top-nav-items" aria-expanded="false" aria-label="{{ i18n "menu_toggle" }}">{{ partial "helpers/icon.html" (dict "name" "fas fa-bars") }}</button>
+    <div class="collapse navbar-collapse" id="top-nav-items">
+      <ul class="nav navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="{{ site.Home.RelPermalink }}#home">{{ i18n "home" }}</a></li>
+        {{ range first 4 $sections }}<li class="nav-item"><a class="nav-link" href="{{ site.Home.RelPermalink }}#{{ .section.id }}">{{ .section.name }}</a></li>{{ end }}
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">{{ i18n "more" }}</button>
+          <ul class="dropdown-menu">{{ range after 4 $sections }}<li><a class="dropdown-item" href="{{ site.Home.RelPermalink }}#{{ .section.id }}">{{ .section.name }}</a></li>{{ end }}</ul>
+        </li>
+        <li class="nav-item dropdown">
+          <button class="nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" id="languageSelector" aria-label="{{ i18n "language_select" }}: {{ site.Language.Label }}">{{ site.Language.Label }}</button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            {{ range hugo.Sites }}
+              {{ $flag := cond (eq .Language.Lang "en") "gb" .Language.Lang }}
+              <li><a class="dropdown-item" data-language="{{ .Language.Lang }}" lang="{{ .Language.Lang }}" hreflang="{{ .Language.Lang }}" href="{{ .Home.RelPermalink }}"{{ if eq .Language.Lang site.Language.Lang }} aria-current="page"{{ end }}><img class="language-flag" src="{{ printf "flags/4x3/%s.svg" $flag | relURL }}" width="20" height="15" alt="" loading="lazy">{{ .Language.Label }}</a></li>
+            {{ end }}
+          </ul>
+        </li>
+        <li class="nav-item"><button class="nav-link theme-toggle" type="button" data-theme-toggle aria-label="{{ i18n "dark_theme" }}" aria-pressed="false">{{ partial "helpers/icon.html" (dict "name" "fas fa-moon") }}<span class="visually-hidden">{{ i18n "dark_theme" }}</span></button></li>
+      </ul>
+    </div>
+  </div>
+</nav>

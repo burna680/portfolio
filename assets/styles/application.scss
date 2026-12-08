@@ -1,0 +1,31 @@
+// Retain Toha's visual system; import only the components used by this site.
+@import 'bootstrap/scss/bootstrap';
+@import 'include-media/dist/_include-media';
+@each $weight in (400, 600, 700) {
+  @font-face {
+    font-family: 'Mulish';
+    font-style: normal;
+    font-weight: $weight;
+    font-display: swap;
+    src: url('../files/mulish-latin-#{$weight}-normal.woff2') format('woff2');
+  }
+}
+@import './variables';
+@import './mixins';
+@import './components/cards';
+@import './components/buttons';
+@import './components/links';
+@import './components/texts';
+@import './components/images';
+@import './components/misc';
+@import './layouts/main';
+@import './navigators/navbar';
+@import './sections/home';
+@import './sections/about';
+@import './sections/skills';
+@import './sections/experiences';
+@import './sections/education';
+@import './sections/projects';
+@import './sections/accomplishments';
+@import './sections/footer';
+@import './portfolio';

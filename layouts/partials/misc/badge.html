@@ -1,0 +1,18 @@
+<div class="col-6 col-lg-4 p-2">
+  {{ if eq .type "certification" }}
+    <div class="certificate-badge">
+      {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ end }}
+        {{ partial "helpers/image.html" (dict "src" .badge "width" 140 "class" "certificate-image" "alt" .name) }}
+      {{ if .url }}</a>{{ end }}
+    </div>
+  {{ else if eq .type "soft-skill-indicator" }}
+    {{ $predefinedColor := not (hasPrefix .color "#") }}
+    {{ $rightProgress := math.Min 50 .percentage | int }}
+    {{ $leftProgress := math.Max 0 (sub .percentage 50) | int }}
+    <div class="circular-progress{{ if $predefinedColor }} {{ .color }}{{ end }}">
+      <span class="circular-progress-left" aria-hidden="true"><span class="circular-progress-bar circular-progress-percentage-{{ $leftProgress }} circular-progress-percentage-50-delay"{{ if not $predefinedColor }} style="border-color: {{ .color }}"{{ end }}></span></span>
+      <span class="circular-progress-right" aria-hidden="true"><span class="circular-progress-bar circular-progress-percentage-{{ $rightProgress }}"{{ if not $predefinedColor }} style="border-color: {{ .color }}"{{ end }}></span></span>
+      <div class="circular-progress-value">{{ .name }}</div>
+    </div>
+  {{ end }}
+</div>

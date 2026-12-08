@@ -1,0 +1,2 @@
+{{ $js := resources.Get "scripts/application.js" | js.Build (dict "targetPath" "assets/application.js" "minify" true "target" "es2020") | fingerprint "sha384" }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
