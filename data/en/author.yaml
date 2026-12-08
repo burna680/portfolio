@@ -10,3 +10,9 @@ summary:
 - I am a Data Scientist and Machine Learning Engineer
 - I build computer vision and OCR pipelines
 - I work on data quality and MLOps
+
+typing:
+  prefix: I am a
+  roles:
+  - data scientist
+  - machine learning engineer

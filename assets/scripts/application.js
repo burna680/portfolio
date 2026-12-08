@@ -61,3 +61,39 @@ if ('IntersectionObserver' in window) {
   }, { rootMargin: '-15% 0px -65% 0px' });
   sections.forEach((section) => observer.observe(section));
 }
+
+// Animate only the profession; the introductory words and alignment stay fixed.
+const profession = document.querySelector('[data-typing-roles]');
+if (profession) {
+  const roles = JSON.parse(profession.dataset.typingRoles);
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let timer;
+  let role = 0;
+  let length = roles[0].length;
+  let deleting = true;
+  function tick() {
+    length += deleting ? -1 : 1;
+    profession.textContent = roles[role].slice(0, length);
+    let delay = deleting ? 45 : 85;
+    if (length === 0) {
+      role = (role + 1) % roles.length;
+      deleting = false;
+      delay = 250;
+    } else if (length === roles[role].length && !deleting) {
+      deleting = true;
+      delay = 2200;
+    }
+    timer = window.setTimeout(tick, delay);
+  }
+  function restart() {
+    window.clearTimeout(timer);
+    role = 0;
+    length = roles[0].length;
+    deleting = true;
+    profession.textContent = motion.matches ? roles.join(' / ') : roles[0];
+    if (!motion.matches && !document.hidden) timer = window.setTimeout(tick, 2200);
+  }
+  motion.addEventListener('change', restart);
+  document.addEventListener('visibilitychange', restart);
+  restart();
+}

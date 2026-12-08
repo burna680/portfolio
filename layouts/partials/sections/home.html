@@ -8,7 +8,10 @@
   <div class="container content text-center">
     {{ partial "helpers/image.html" (dict "src" $author.image "width" 148 "class" "rounded-circle portrait" "alt" $author.name "loading" "eager") }}
     <h1 class="greeting" id="home-heading">{{ $author.greeting }} {{ $author.nickname }}</h1>
-    <p class="professional-summary">{{ index $author.summary 0 }}</p>
+    <p class="professional-summary">
+      <span class="visually-hidden">{{ index $author.summary 0 }}</span>
+      <span aria-hidden="true">{{ $author.typing.prefix }} <span data-typing-roles="{{ $author.typing.roles | jsonify }}">{{ index $author.typing.roles 0 }}</span></span>
+    </p>
   </div>
   <a class="hero-next" href="#about" aria-label="{{ i18n "about_link" }}">{{ partial "helpers/icon.html" (dict "name" "fas fa-chevron-down") }}</a>
 </section>

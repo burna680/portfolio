@@ -28,7 +28,7 @@ html[data-theme] :where(a, button):focus-visible { outline: 3px solid #0e7490 !i
 .home .content { position: relative; top: auto; height: auto; padding: 5rem 1.25rem; }
 .home .portrait { width: 148px; height: 148px; max-width: none; object-fit: cover; border: 4px solid #e2e8f0; padding: 0; margin-inline: auto; }
 .home .greeting { font-size: clamp(2rem, 4vw, 2.5rem); color: #fff; }
-.home .professional-summary { font-size: clamp(1rem, 2.3vw, 1.25rem); color: #fff; max-width: 44rem; margin: 1rem auto 0; text-wrap: balance; }
+.home .professional-summary { font-size: clamp(1rem, 2.3vw, 1.25rem); color: #fff; max-width: 44rem; margin: 1rem auto 0; text-align: center; min-height: 3em; }
 .hero-next { position: absolute; bottom: 2rem; color: white !important; display: grid; place-items: center; width: 48px; height: 48px; font-size: 1.5rem; }
 .about-section .social-link a { display: inline-grid; place-items: center; width: 44px; height: 44px; }
 .filter-buttons, [data-filter-group] [role='group'] { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem; margin-bottom: 1.5rem; }

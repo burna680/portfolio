@@ -10,3 +10,9 @@ summary:
 - Soy científico de datos e ingeniero en Machine Learning
 - Desarrollo pipelines de visión por computadora y OCR
 - Trabajo en calidad de datos y MLOps
+
+typing:
+  prefix: Soy
+  roles:
+  - científico de datos
+  - ingeniero de machine learning

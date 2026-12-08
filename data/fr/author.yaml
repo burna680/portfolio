@@ -10,3 +10,9 @@ summary:
 - Je suis ingénieur Machine Learning et Data Scientist
 - Je développe des pipelines de vision par ordinateur et d’OCR
 - Je travaille sur la qualité des données et le MLOps
+
+typing:
+  prefix: Je suis
+  roles:
+  - scientifique des données
+  - ingénieur en machine learning
