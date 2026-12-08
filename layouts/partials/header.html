@@ -1,0 +1,37 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{ $description := (index hugo.Data site.Language.Lang).site.description }}
+{{ $title := printf "%s | %s" site.Title (i18n "portfolio_title") }}
+{{ if not .IsHome }}{{ $title = printf "404 | %s" site.Title }}{{ end }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+{{ if .IsHome }}
+<link rel="canonical" href="{{ .Permalink }}">
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">{{ end }}
+<link rel="alternate" hreflang="x-default" href="{{ site.BaseURL }}">
+{{ else }}<meta name="robots" content="noindex, follow">{{ end }}
+{{ $social := (resources.Get "images/site/dark_theme_background.jpg").Fill "1200x630 jpg q82" }}
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $social.Permalink }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.Title }} — {{ i18n "portfolio_title" }}">
+{{ $locales := dict "en" "en_US" "es" "es_AR" "fr" "fr_FR" }}
+<meta property="og:locale" content="{{ index $locales site.Language.Lang }}">
+{{ range .Translations }}<meta property="og:locale:alternate" content="{{ index $locales .Language.Lang }}">{{ end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $social.Permalink }}">
+{{ $favicon := (resources.Get "images/site/logo.png").Resize "42x png" }}
+<link rel="icon" type="image/png" href="{{ $favicon.RelPermalink }}">
+<meta name="color-scheme" content="light dark">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')==='dark'?'dark':'light'}catch{}</script>
+{{ partial "helpers/style-bundle.html" . }}
+{{ if .IsHome }}
+{{ $person := dict "@context" "https://schema.org" "@type" "Person" "name" "Lucas Burna" "url" site.BaseURL "jobTitle" "Data Scientist and Machine Learning Engineer" "sameAs" (slice "https://github.com/burna680" "https://www.linkedin.com/in/lucas-burna") }}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{ end }}

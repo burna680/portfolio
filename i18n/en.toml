@@ -1,0 +1,14 @@
+[skip_content]
+other = "Skip to content"
+[portfolio_title]
+other = "Data Science & Machine Learning"
+[about_link]
+other = "Read about my work"
+[menu_toggle]
+other = "Toggle navigation"
+[language_select]
+other = "Choose language"
+[dark_theme]
+other = "Dark theme"
+[page_missing]
+other = "This page does not exist."

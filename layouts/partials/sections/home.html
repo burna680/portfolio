@@ -1,0 +1,14 @@
+{{ $author := (index hugo.Data site.Language.Lang).author }}
+{{ $background := resources.Get "images/site/dark_theme_background.jpg" }}
+{{ $small := $background.Resize "640x webp q75" }}
+{{ $medium := $background.Resize "1280x webp q75" }}
+{{ $large := $background.Resize "1920x webp q75" }}
+<section class="home container-fluid" id="home" aria-labelledby="home-heading">
+  <img class="hero-background" src="{{ $medium.RelPermalink }}" srcset="{{ $small.RelPermalink }} 640w, {{ $medium.RelPermalink }} 1280w, {{ $large.RelPermalink }} 1920w" sizes="100vw" width="{{ $medium.Width }}" height="{{ $medium.Height }}" alt="" fetchpriority="high">
+  <div class="container content text-center">
+    {{ partial "helpers/image.html" (dict "src" $author.image "width" 148 "class" "rounded-circle portrait" "alt" $author.name "loading" "eager") }}
+    <h1 class="greeting" id="home-heading">{{ $author.greeting }} {{ $author.nickname }}</h1>
+    <p class="professional-summary">{{ index $author.summary 0 }}</p>
+  </div>
+  <a class="hero-next" href="#about" aria-label="{{ i18n "about_link" }}">{{ partial "helpers/icon.html" (dict "name" "fas fa-chevron-down") }}</a>
+</section>

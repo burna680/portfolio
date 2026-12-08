@@ -1,79 +1,46 @@
-# section information
 section:
-  name: Accomplishments
+  name: Certifications
   id: accomplishments
   enable: true
   weight: 6
   showOnNavbar: true
-  # Can optionally hide the title in sections
-  # hideTitle: true
-
-
-# Your accomplishments
 accomplishments:
-- name:  Databricks Certified Associate Machine Learning
-  timeline: "Mars 2025"
+- name: Databricks Certified Associate Machine Learning
+  timeline: Mars 2025
   organization:
-    name: Databricks 
+    name: Databricks
     url: https://www.databricks.com/
-  courseOverview: L'examen Databricks Certified Machine Learning Associate évalue la capacité à réaliser des tâches de machine learning de base de bout en bout sur Databricks, y compris l'exploration des données, l'ingénierie des caractéristiques, l'entraînement, l'ajustement, l'évaluation et le déploiement de modèles, ainsi que l'utilisation d'outils tels qu'AutoML, Unity Catalog et MLflow.
-  certificateURL: "https://api.accredible.com/v1/auth/invite?code=899615dd18073fd39010&credential_id=17b8e0d8-6a93-4b24-9fb6-dbfbe33659a0&url=https%3A%2F%2Fcredentials.databricks.com%2F17b8e0d8-6a93-4b24-9fb6-dbfbe33659a0&ident=92f8a906-ba81-4450-b84d-db40afc32dfc"
-
+  courseOverview: 'Machine Learning sur Databricks : exploration des données, ingénierie des caractéristiques,
+    entraînement, ajustement, évaluation, déploiement et outils comme AutoML, Unity Catalog et MLflow.'
+  certificateURL: https://api.accredible.com/v1/auth/invite?code=899615dd18073fd39010&credential_id=17b8e0d8-6a93-4b24-9fb6-dbfbe33659a0&url=https%3A%2F%2Fcredentials.databricks.com%2F17b8e0d8-6a93-4b24-9fb6-dbfbe33659a0&ident=92f8a906-ba81-4450-b84d-db40afc32dfc
 - name: Effective MLOps - Model Development
-  timeline: "Nov 2024"
+  timeline: Nov. 2024
   organization:
     name: Weights & Biases
     url: https://wandb.ai/site/
-  courseOverview: Flux de travail en Machine Learning fondés sur des principes pour le développement de modèles
-  certificateURL: "https://www.credential.net/75adf12e-53fc-4f81-8efb-43e4dd3436c3#gs.hx068h"
-
+  courseOverview: Flux de travail d’apprentissage automatique fondés sur des principes pour le développement
+    de modèles.
+  certificateURL: https://www.credential.net/75adf12e-53fc-4f81-8efb-43e4dd3436c3#gs.hx068h
 - name: AWS Educate Introduction to Cloud 101
-  timeline: "Nov 2024"
+  timeline: Nov. 2024
   organization:
     name: AWS
     url: https://awseducate.instructure.com/
-  courseOverview: Introduction au Cloud
-  certificateURL: "https://www.credly.com/badges/4459c260-9deb-4d79-9d68-304ab51f04ba/public_url"
-
+  courseOverview: Introduction à l’informatique en nuage.
+  certificateURL: https://www.credly.com/badges/4459c260-9deb-4d79-9d68-304ab51f04ba/public_url
 - name: AI Agents in LangGraph
-  timeline: "Aug 2024"
+  timeline: Août 2024
   organization:
     name: DeepLearningAI
     url: https://www.deeplearning.ai/
-  courseOverview: Construction des flux de travail d'IA agentique en utilisant LangGraph de LangChain et la recherche agentique de Tavily.
-  certificateURL: "https://learn.deeplearning.ai/accomplishments/f1ddba07-d715-4fe4-ae33-2dd6a3d7aa18?usp=sharing"
-
+  courseOverview: Construction de flux de travail avec des agents d’IA grâce à LangGraph de LangChain
+    et à la recherche Tavily.
+  certificateURL: https://learn.deeplearning.ai/accomplishments/f1ddba07-d715-4fe4-ae33-2dd6a3d7aa18?usp=sharing
 - name: Machine Learning
-  timeline: "Jul 2024"
+  timeline: Juil. 2024
   organization:
     name: DeepLearningAI
     url: https://www.deeplearning.ai/
-  courseOverview: "Cours court sur l'utilisation puissante et extensible du cadre LangChain, en utilisant des prompts, l'analyse, la mémoire, les chaînes, la réponse aux questions et les agents."
-  certificateURL: "https://learn.deeplearning.ai/accomplishments/2e422a46-be82-4087-b0cd-d07c801c3697?usp=sharing"
-
-
-# - name: Machine Learning
-#   timeline: "Jun 2020 - Jan 2021"
-#   organization:
-#     name: Coursera
-#     url: https://www.coursera.org
-#   courseOverview: "This course provides a broad introduction to machine learning, datamining, and statistical pattern recognition. Topics include: (i) Supervised learning (parametric/non-parametric algorithms, support vector machines, kernels, neural networks). (ii) Unsupervised learning (clustering, dimensionality reduction, recommender systems, deep learning). (iii) Best practices in machine learning (bias/variance theory; innovation process in machine learning and AI)."
-#   certificateURL: "https://example.com"
-
-# - name: Grokking the System Design Interview
-#   timeline: "Jan 2018 - Sept 2018"
-#   organization:
-#     name: educative
-#     url: https://www.educative.io
-#   courseOverview: This course is a complete guide to master the SDIs. It is created by hiring managers who’ve been working at Google, Facebook, Microsoft, and Amazon. We've carefully chosen a set of questions that have not only been repeatedly asked at top companies, but also provide a thorough experience to handle any system design problem.
-#   certificateURL: "https://example.com"
-
-# - name: Mastering Multithreading Programming with Go (Golang)
-#   timeline: "Nov 2017 - Mar 2018"
-#   organization:
-#     name: Udemy
-#     url: https://www.udemy.com
-#   courseOverview: Discover how to create responsive and high performance software. Develop programs with Golang that are highly Concurrent and Parallel. Improve your programming skills in Go with more advanced, multithreading topics.
-#   certificateURL: "https://example.com"
- 
-
+  courseOverview: 'Cours court sur LangChain : prompts, analyse, mémoire, chaînes, réponses aux questions
+    et agents.'
+  certificateURL: https://learn.deeplearning.ai/accomplishments/2e422a46-be82-4087-b0cd-d07c801c3697?usp=sharing

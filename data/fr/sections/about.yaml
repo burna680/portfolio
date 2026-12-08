@@ -1,103 +1,39 @@
-# section information
 section:
-  name: Sur moi
+  name: À propos
   id: about
   enable: true
   weight: 1
   showOnNavbar: true
   template: sections/about.html
-
-# your designation
-designation: Machine Learning Engineer
-# your company information
+designation: Ingénieur Machine Learning | Data Scientist
 company:
   name: Mutt Data
-  url: "https://muttdata.ai/"
-
-# your resume. this file path should be relative to you "static" directory
-# Dreprecated. Use resourceLinks instead.
-# resume: "files/resume.pdf"
-
-# a summary about you
-summary: "Je suis un Ingénieur en Machine Learning spécialisé en IA et en ingénierie logicielle. Je me spécialise dans le développement et l'optimisation de modèles de ML, depuis la collecte des données jusqu'au déploiement, avec une expérience en intelligence artificielle conversationnelle, vision par ordinateur et MLOps. Axé sur l'efficacité et l'impact, je transforme des problèmes complexes en solutions concrètes tout en restant à jour sur les technologies émergentes."
-# your social links
-# give as many as you want. use font-awesome for the icons.
+  url: https://muttdata.ai/
+summary: Je suis ingénieur Machine Learning et Data Scientist, spécialisé en vision par ordinateur en
+  production, en OCR et en modèles de décision structurés rapides (System 1). Je développe des pipelines
+  Python qui relient la curation des données, l’entraînement et l’évaluation des modèles, leur registre
+  et le suivi des KPI métier, en mettant l’accent sur la qualité des données et les évaluations reproductibles.
+  Ma langue maternelle est l’espagnol ; je parle également anglais et français.
 socialLinks:
-# - name: Email
-#   icon: "fas fa-envelope"
-#   url: "mailto:burna680@gmail.com"
-
-- name: Github
-  icon: "fab fa-github"
-  url: "https://www.github.com/burna680"
-
-# - name: Stackoverflow
-#   icon: "fab fa-stack-overflow"
-#   url: "#"
-
+- name: GitHub
+  icon: fab fa-github
+  url: https://github.com/burna680
 - name: LinkedIn
-  icon: "fab fa-linkedin"
-  url: "https://www.linkedin.com/in/lucas-burna"
-
-# - name: Twitter
-#   icon: "fab fa-twitter"
-#   url: "#"
-
-# - name: Facebook
-#   icon: "fab fa-facebook"
-#   url: "#"
-
-# - name: Mastadon
-#   icon: "fab fa-mastodon"
-#   url: "#"
-#   rel: "me noopener"
-
-# - name: ResearchGate
-#   icon: "fab fa-researchgate"
-#   url: "https://www.researchgate.net/profile/john-doe"
-
-# You can put custom buttons to link your relevant resources.
-# For example, you can put link for your resume.
+  icon: fab fa-linkedin
+  url: https://www.linkedin.com/in/lucas-burna
 resourceLinks:
-- title: "Mon Currículum Vitae"
-  url: "files/resume_fr.pdf"
-
-# Show your badges
-# You can show your verifiable certificates from https://www.credly.com.
-# You can also show a circular bar indicating the level of expertise on a certain skill
+- title: Mon CV
+  url: files/resume_fr.pdf
 badges:
-# - type: certification
-#   name: Certified Kubernetes Security Specialist
-#   url: "https://www.credly.com/org/the-linux-foundation/badge/exam-developer-certified-kubernetes-security-specialist"
-#   badge: "https://images.credly.com/size/680x680/images/f4bf92ed-8985-40b2-bc07-2f9308780854/kubernetes-security-specialist-logo-examdev.png"
-
-# - type: certification
-#   name: Istio and IBM Cloud Kubernetes Service
-#   url: "https://www.credly.com/org/the-linux-foundation/badge/exam-developer-certified-kubernetes-security-specialist"
-#   badge: "https://images.credly.com/size/680x680/images/8d34d489-84bf-4861-a4a0-9e9d68318c5c/Beyond_basics_of_Istio_on_Cloud_v2.png"
-
-# - type: certification
-#   name: Artificial Intelligence and Machine Learning
-#   url: "https://www.credly.com/org/grupo-bancolombia/badge/artificial-intelligence-and-machine-learning"
-#   badge: "https://images.credly.com/size/680x680/images/e027514f-9d07-4b29-862f-fe21a8aaebf1/ae.png"
-
 - type: soft-skill-indicator
-  name: Communicator
+  name: Communication
   percentage: 100
   color: green
-
 - type: soft-skill-indicator
-  name: Team Work
+  name: Travail en équipe
   percentage: 100
   color: yellow
-
 - type: soft-skill-indicator
-  name: Hard Working
+  name: Implication
   percentage: 100
   color: orange
-
-# you can also provide color code instead of the color name
-# - type: soft-skill-indicator
-#   name: Example 1
-#   percentage: 75
-#   color: "#00adb5"

@@ -1,67 +1,59 @@
-# section information
 section:
-  name: Experiences
+  name: Experience
   id: experiences
   enable: true
   weight: 4
   showOnNavbar: true
-  # Can optionally hide the title in sections
-  # hideTitle: true 
-
-# Your experiences
 experiences:
-
 - company:
     name: Mutt Data
-    url: "https://muttdata.ai/"
-    location: Remote
+    url: https://muttdata.ai/
+    location: Buenos Aires, Argentina
     logo: /images/sections/experiences/mutt_data_logo.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company2.jpg
-    overview: Mutt Data is a technology company that offers machine learning and data science solutions to businesses.
-
+    overview: Mutt Data is a technology company that offers machine learning and data science solutions
+      to businesses.
   positions:
   - designation: Machine Learning Engineer
     start: Jan 2025
     end: Present
     responsibilities:
-    - Led the productization of ML models by implementing MLops best practices, enhancing model performance, reliability, and scalability for client use cases.
-    - Bridged Data Science and Engineering roles by managing model lifecycle optimization, infrastructure orchestration, and data governance, ensuring seamless integration.
-    - Fostered innovation by researching and deploying emerging technologies, contributing to internal knowledge sharing and industry-leading AI/ML practices.
-
+    - Implemented open-source System 1 decision models fine-tuned with LoRA and combined them with business
+      rules in a product-matching pipeline for dynamic pricing.
+    - Engineered OCR extraction workflows for pharmaceutical packaging, combining Python data curation,
+      YOLO crops, OpenCV preprocessing, and AWS Textract.
+    - Automated Databricks and MLflow workflows for detection, recognition, end-to-end evaluation, champion/challenger
+      promotion, rollback, and endpoint updates.
+    - Built image-recognition ETL workflows to improve data quality and launched KPI dashboards for operational
+      performance monitoring.
 - company:
     name: Scale AI
-    url: "https://scale.com/"
-    location: Remote
+    url: https://scale.com/
+    location: Buenos Aires, Argentina
     logo: /images/sections/experiences/scale_AI_logo.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company2.jpg
-    overview: Scale provides labeled data for training AI applications, leveraging enterprise data to customize generative models. Its platform offers tools to collect, curate, and annotate data, while also optimizing and evaluating models to ensure AI performance tailored to business needs.
-
+    overview: Scale provides labeled data for training AI applications, leveraging enterprise data to
+      customize generative models. Its platform offers tools to collect, curate, and annotate data, while
+      also optimizing and evaluating models to ensure AI performance tailored to business needs.
   positions:
-  - designation: Software Engineer Freelance
-    start: Feb 2023
+  - designation: Freelance Software Engineer
+    start: Apr 2023
     end: Jun 2024
     responsibilities:
-    - Improved chatbot efficiency by delivering high quality code for conversational AI systems, resulting in increased user satisfaction and response coherence.
-    - Enhanced dataset quality by collaborating with cross-functional teams to create high-quality datasets, increasing model accuracy.
-
+    - Delivered Python code and data-quality reviews for conversational AI workflows, improving prompt,
+      response, and evaluation consistency across model-training tasks.
+    - Collaborated with reviewers to structure datasets for language-model evaluation and instruction-following
+      use cases.
 - company:
     name: Zowl Labs
-    url: "https://www.zowllabs.com/"
-    location: Buenos Aires, AR
+    url: https://www.zowllabs.com/
+    location: Buenos Aires, Argentina
     logo: /images/sections/experiences/zowllabs_logo.jpeg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company1.jpg
-    # company overview
-    overview: Zowl Labs is a recognized startup for AI-based health diagnosis in professional enviroments
+    overview: Zowl Labs is a recognized startup for AI-based health diagnosis in professional environments
   positions:
-  - designation: Computer Vision Developer
+  - designation: Computer Vision Engineer
     start: Aug 2021
-    # don't provide end date if you are currently working there. It will be replaced by "Present"
     end: Feb 2023
-    # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Accelerated project workflow by overseeing the entire lifecycle of computer vision models, from data collection to deployment
-    - Optimized model performance by designing and implementing a physical prototype for a computer vision experiment setup, ensuring precise evaluation conditions.
-    - Delivered state-of-the-art research insights monthly, leading to continuous innovation and improved project outcomes
+    - Managed computer vision workflows from data collection and experiment design through evaluation,
+      deployment handoff, and stakeholder reporting.
+    - Designed physical experiment setups and validation procedures to make model and prototype evaluations
+      repeatable.

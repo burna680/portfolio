@@ -1,38 +1,31 @@
 [build]
-command = "hugo --gc --minify"
+command = "node scripts/bootstrap.mjs --run npm ci && node scripts/bootstrap.mjs --run npm run build"
 publish = "public"
 
-[context.production.environment]
-HUGO_ENABLEGITINFO = "true"
-HUGO_ENV           = "production"
-HUGO_VERSION       = "0.133.1"
-NODE_VERSION       = "v20.17.0"
-NPM_VERSION        = "10.8.3"
+[build.environment]
+# Netlify installs npm packages before the build command. These two values mirror
+# toolchain.json and are validated by check-artifact.mjs.
+NODE_VERSION = "24.23.0"
+NPM_VERSION = "11.21.3"
+# Keep tool downloads outside public/.
+PORTFOLIO_TOOLCHAIN_CACHE = "/opt/build/cache/portfolio-toolchain"
+HUGO_ENV = "production"
 
-[context.split1]
-command = "hugo mod tidy && hugo mod npm pack && npm install && hugo --gc --minify --enableGitInfo"
+[[headers]]
+for = "/assets/*"
+  [headers.values]
+  Cache-Control = "public, max-age=31536000, immutable"
 
-    [context.split1.environment]
-    HUGO_ENV     = "production"
-    HUGO_VERSION = "0.133.1"
-    NODE_VERSION = "v20.17.0"
-    NPM_VERSION  = "10.8.3"
+[[headers]]
+for = "/files/*.pdf"
+  [headers.values]
+  Cache-Control = "public, max-age=0, must-revalidate"
 
-[context.deploy-preview]
-command = "hugo mod tidy && hugo mod npm pack && npm install && hugo --gc --minify --buildFuture -b $DEPLOY_PRIME_URL"
+[[headers]]
+for = "/*"
+  [headers.values]
+  X-Content-Type-Options = "nosniff"
+  Referrer-Policy = "strict-origin-when-cross-origin"
 
-    [context.deploy-preview.environment]
-    HUGO_VERSION = "0.133.1"
-    NODE_VERSION = "v20.17.0"
-    NPM_VERSION  = "10.8.3"
-
-[context.branch-deploy]
-command = "hugo mod tidy && hugo mod npm pack && npm install && hugo --gc --minify -b $DEPLOY_PRIME_URL"
-
-    [context.branch-deploy.environment]
-    HUGO_VERSION = "0.133.1"
-    NODE_VERSION = "v20.17.0"
-    NPM_VERSION  = "10.8.3"
-
-[context.next.environment]
-HUGO_ENABLEGITINFO = "true"
+# Hugo emits 404.html; Netlify uses it with HTTP 404 automatically.
+# Do not add a catch-all rewrite to index.html.

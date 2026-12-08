@@ -1,66 +1,61 @@
-# section information
 section:
-  name: Expériences
+  name: Expérience
   id: experiences
   enable: true
   weight: 4
   showOnNavbar: true
-  # Can optionally hide the title in sections
-  # hideTitle: true 
-
-# Your experiences
 experiences:
-
 - company:
     name: Mutt Data
-    url: "https://muttdata.ai/"
-    location: À distance
+    url: https://muttdata.ai/
+    location: Buenos Aires, Argentine
     logo: /images/sections/experiences/mutt_data_logo.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company2.jpg
-    overview: Mutt Data est une entreprise technologique qui propose des solutions de machine learning et de science des données aux entreprises.
-
+    overview: Mutt Data est une entreprise technologique qui propose des solutions de machine learning
+      et de science des données aux entreprises.
   positions:
-  - designation: Machine Learning Engineer
-    start: Jan 2025
-    end: Present
+  - designation: Ingénieur Machine Learning
+    start: Janv. 2025
+    end: Aujourd’hui
     responsibilities:
-    - Mise en production de modèles de ML en appliquant les meilleures pratiques MLOps pour améliorer performance, fiabilité et scalabilité.
-    - Gestion du cycle de vie des modèles, orchestration des infrastructures et gouvernance des données pour une intégration fluide.
-    - Recherche et déploiement de technologies émergentes, contribuant aux meilleures pratiques IA/ML.
-    
+    - Implémentation de modèles de décision System 1 open source affinés avec LoRA, combinés à des règles
+      métier dans un pipeline de matching de produits pour la tarification dynamique.
+    - 'Création de flux d’extraction OCR pour emballages pharmaceutiques : curation de données en Python,
+      recadrage avec YOLO, prétraitement OpenCV et AWS Textract.'
+    - 'Automatisation du cycle de vie des modèles sous Databricks et MLflow : détection, reconnaissance,
+      évaluation de bout en bout, promotion champion/challenger, rollback et mise à jour des endpoints.'
+    - Mise en place de processus ETL de reconnaissance d’images pour améliorer la qualité des données
+      et de tableaux de bord KPI pour suivre la performance opérationnelle.
 - company:
     name: Scale AI
-    url: "https://scale.com/"
-    location: Remote
+    url: https://scale.com/
+    location: Buenos Aires, Argentine
     logo: /images/sections/experiences/scale_AI_logo.png
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company2.jpg
-    overview: Scale fournit des données étiquetées pour l'entraînement des applications IA, en utilisant les données d'entreprise pour personnaliser les modèles génératifs. Sa plateforme offre des outils pour collecter, organiser et annoter les données, tout en optimisant et évaluant les modèles pour garantir des performances IA adaptées aux besoins des entreprises.
-
+    overview: Scale fournit des données étiquetées pour l'entraînement des applications IA, en utilisant
+      les données d'entreprise pour personnaliser les modèles génératifs. Sa plateforme offre des outils
+      pour collecter, organiser et annoter les données, tout en optimisant et évaluant les modèles pour
+      garantir des performances IA adaptées aux besoins des entreprises.
   positions:
-  - designation: Software Engineer Freelance
-    start: Feb 2023
-    end: Jun 2024
+  - designation: Ingénieur logiciel freelance
+    start: Avr. 2023
+    end: Juin 2024
     responsibilities:
-    - Amélioration de l’efficacité des chatbots avec un code de qualité pour IA conversationnelle, augmentant la satisfaction et la cohérence des réponses.
-    - Collaboration inter-équipes pour améliorer la qualité des datasets et la précision des modèles.
+    - Livraison de code Python et de revues de qualité des données pour des systèmes d’IA conversationnelle,
+      améliorant la cohérence des prompts, des réponses et des évaluations.
+    - Collaboration avec les équipes de revue pour structurer des jeux de données d’évaluation de modèles
+      de langage et de suivi d’instructions.
 - company:
     name: Zowl Labs
-    url: "https://www.zowllabs.com/"
-    location: Buenos Aires, AR
+    url: https://www.zowllabs.com/
+    location: Buenos Aires, Argentine
     logo: /images/sections/experiences/zowllabs_logo.jpeg
-    # Can optionally show a different logo for dark theme
-    # darkLogo: /images/sections/experiences/company1.jpg
-    # company overview
-    overview: Zowl Labs est une startup reconnue pour son diagnostic de santé basé sur l'IA dans des environnements professionnels.
+    overview: Zowl Labs est une startup reconnue pour son diagnostic de santé basé sur l'IA dans des environnements
+      professionnels.
   positions:
-  - designation: Computer Vision Developer
-    start: Aug 2021
-    # don't provide end date if you are currently working there. It will be replaced by "Present"
-    end: Feb 2023
-    # give some points about what was your responsibilities at the company.
+  - designation: Ingénieur vision par ordinateur
+    start: Août 2021
+    end: Févr. 2023
     responsibilities:
-    - Supervision du cycle de vie des modèles de vision par ordinateur, optimisant la collecte des données et le déploiement.
-    - Conception d’un prototype physique pour tester et optimiser la performance des modèles de vision par ordinateur.
-    - Partage d’analyses de recherche mensuelles, favorisant l’innovation continue
+    - Pilotage de projets de vision par ordinateur, de la collecte des données et de la conception expérimentale
+      à l’évaluation, au transfert pour déploiement et à la présentation des résultats.
+    - Conception de dispositifs physiques et de procédures de validation pour des évaluations reproductibles
+      de modèles et de prototypes.

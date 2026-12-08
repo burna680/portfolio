@@ -1,0 +1,9 @@
+{{- $name := .name | default "" -}}
+{{- $style := cond (or (strings.Contains $name "fab ") (strings.Contains $name "fa-brands ")) "brands" "solid" -}}
+{{- $slug := replaceRE `^.*\bfa-([a-z0-9-]+)$` "$1" $name -}}
+{{- $aliases := dict "external-link-alt" "up-right-from-square" "map-marker-alt" "location-dot" "phone-alt" "phone" -}}
+{{- $slug = index $aliases $slug | default $slug -}}
+{{- with resources.Get (printf "icons/fontawesome/%s/%s.svg" $style $slug) -}}
+  {{- $svg := replaceRE `<svg ` (printf `<svg class="svg-icon %s" aria-hidden="true" focusable="false" ` ($.class | default "")) .Content -}}
+  {{- $svg | safeHTML -}}
+{{- else -}}{{- errorf "Missing icon: %s" $name -}}{{- end -}}

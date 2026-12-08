@@ -1,4 +1,3 @@
-# Section information
 section:
   name: Habilidades
   id: skills
@@ -6,98 +5,124 @@ section:
   weight: 2
   showOnNavbar: true
   filter: true
-  # Can optionally hide the title in sections
-  # hideTitle: true
-
-# Filter buttons
 buttons:
-- name: Todo
-  filter: "all"
-- name: Básico
-  filter: "basic"
-- name: Lenguaje
-  filter: "language"
-- name: Container
-  filter: "container"
-- name: Framework
-  filter: "framework"
-- name: API
-  filter: "api"
-- name: Web App
-  filter: "web-app"
-- name: Machine Learning
-  filter: "machine-learning"
-- name: Data Analysis
-  filter: "data-analysis"
-
-# Your Skills.
+- name: Todas
+  filter: all
+- name: ML y visión por computadora
+  filter: ml-vision
+- name: Datos y MLOps
+  filter: data-mlops
+- name: LLM y NLP
+  filter: llm-nlp
+- name: Programación y bases de datos
+  filter: programming-databases
 skills:
-- name: TensorFlow
-  logo: /images/sections/skills/TensorFlow.png
-  #summary: "Extensive experience in building, training, and optimizing deep learning models using TensorFlow."
-  categories: ["machine-learning", "framework"]
-  url: "https://www.tensorflow.org/"
-
-- name: Python
-  logo: /images/sections/skills/python.png
-  #summary: "Proficient in Python programming for a variety of applications, including machine learning and data analysis."
-  categories: ["language"]
-  url: "https://www.python.org/"
-
-- name: Pandas
-  logo: /images/sections/skills/pandas.png
-  #summary: "Experienced in data manipulation and analysis using the pandas library for structured data."
-  categories: ["data-analysis"]
-  url: "https://pandas.pydata.org/"
-
+- name: PyTorch
+  categories:
+  - ml-vision
+- name: YOLO / Ultralytics
+  categories:
+  - ml-vision
+- name: OpenCV
+  categories:
+  - ml-vision
+- name: AWS Textract
+  categories:
+  - ml-vision
+- name: EasyOCR
+  categories:
+  - ml-vision
 - name: scikit-learn
   logo: /images/sections/skills/scikit-learn.png
-  #summary: "Skilled in building and evaluating machine learning models using scikit-learn."
-  categories: ["machine-learning", "framework"]
-  url: "https://scikit-learn.org/"
-
+  url: https://scikit-learn.org/
+  categories:
+  - ml-vision
+- name: TensorFlow
+  logo: /images/sections/skills/TensorFlow.png
+  url: https://www.tensorflow.org/
+  categories:
+  - ml-vision
 - name: Keras
   logo: /images/sections/skills/keras.png
-  #summary: "Experienced in developing deep learning models using Keras for efficient experimentation and prototyping."
-  categories: ["machine-learning", "framework"]
-  url: "https://keras.io/"
-
-- name: FastAPI
-  logo: /images/sections/skills/FastAPI.png
-  #summary: "Experienced in building high-performance APIs using FastAPI for web applications and microservices."
-  categories: ["framework", "api"]
-  url: "https://fastapi.tiangolo.com/"
-
+  url: https://keras.io/
+  categories:
+  - ml-vision
+- name: Databricks
+  categories:
+  - data-mlops
+- name: MLflow
+  logo: /images/sections/skills/mlflow.png
+  url: https://mlflow.org/
+  categories:
+  - data-mlops
 - name: Docker
   logo: /images/sections/skills/docker.svg
-  #summary: "Write most of the programs as dockerized container. Experienced with multi-stage, multi-arch build process."
-  categories: ["container"]
-  url: "https://www.docker.com/"
-
-- name: Linux
-  logo: /images/sections/skills/linux.png
-  #summary: "Using as the main operating system. Capable of writing bash/shell scripts."
-  categories: ["basic","others"]
-
+  url: https://www.docker.com/
+  categories:
+  - data-mlops
 - name: Git
   logo: /images/sections/skills/git.png
-  #summary: "Experienced with git-based development. Mostly, use Github. Also, have experience in working with GitLab."
-  categories: ["basic"]
-  url: "https://git-scm.com/"
-
-- name: C++
-  logo: /images/sections/skills/c++.png
-  #summary: "Intermediate knowledge in C/C++ programming. Used for object detection and problem solving."
-  categories: ["language"]
-
-- name: MLFlow
-  logo: /images/sections/skills/mlflow.png
-  #summary: "Skilled in managing and tracking machine learning experiments using MLFlow."
-  categories: ["machine-learning", "mlops"]
-  url: "https://mlflow.org/"
-
+  url: https://git-scm.com/
+  categories:
+  - data-mlops
+- name: pandas
+  logo: /images/sections/skills/pandas.png
+  url: https://pandas.pydata.org/
+  categories:
+  - data-mlops
+- name: Polars
+  categories:
+  - data-mlops
+- name: Parquet
+  categories:
+  - data-mlops
+- name: Label Studio
+  categories:
+  - data-mlops
 - name: Streamlit
   logo: /images/sections/skills/streamlit.png
-  #summary: "Experienced in building interactive web applications for data visualization and machine learning models using Streamlit."
-  categories: ["framework", "web-app"]
-  url: "https://streamlit.io/"
+  url: https://streamlit.io/
+  categories:
+  - data-mlops
+- name: Linux
+  logo: /images/sections/skills/linux.png
+  categories:
+  - data-mlops
+- name: Ajuste fino con LoRA
+  categories:
+  - llm-nlp
+- name: Generación aumentada por recuperación (RAG)
+  categories:
+  - llm-nlp
+- name: LangChain
+  categories:
+  - llm-nlp
+- name: LlamaIndex
+  categories:
+  - llm-nlp
+- name: DeepLake
+  categories:
+  - llm-nlp
+- name: Python
+  logo: /images/sections/skills/python.png
+  url: https://www.python.org/
+  categories:
+  - programming-databases
+- name: C++
+  logo: /images/sections/skills/c++.png
+  categories:
+  - programming-databases
+- name: PostgreSQL
+  categories:
+  - programming-databases
+- name: MySQL
+  categories:
+  - programming-databases
+- name: MongoDB
+  categories:
+  - programming-databases
+- name: FastAPI
+  logo: /images/sections/skills/FastAPI.png
+  url: https://fastapi.tiangolo.com/
+  categories:
+  - programming-databases

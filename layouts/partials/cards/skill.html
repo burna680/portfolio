@@ -1,0 +1,5 @@
+<div class="col-12 col-sm-6 col-lg-4 pt-2 filtr-item" data-categories="{{ with .categories }}{{ delimit . " " }}{{ end }}">
+  <article class="card skill-card">
+    {{ partial "cards/skill-content.html" . }}
+  </article>
+</div>

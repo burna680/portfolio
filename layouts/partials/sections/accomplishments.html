@@ -1,0 +1,9 @@
+{{- $sectionID := .section.id | default (urlize .section.name) -}}
+<section class="container-fluid anchor pb-5 accomplishments-section" id="{{ $sectionID }}" aria-labelledby="{{ $sectionID }}-heading">
+  <h2 class="text-center section-heading{{ if .section.hideTitle }} visually-hidden{{ end }}" id="{{ $sectionID }}-heading">{{ .section.name }}</h2>
+  <div class="container">
+    <div class="row">
+      {{ range .accomplishments }}{{ partial "cards/accomplishments.html" . }}{{ end }}
+    </div>
+  </div>
+</section>

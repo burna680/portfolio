@@ -1,0 +1,3 @@
+{{ $options := dict "transpiler" "dartsass" "targetPath" "assets/application.css" "outputStyle" "compressed" "includePaths" (slice "node_modules") "silenceDeprecations" (slice "import" "global-builtin" "color-functions" "if-function") }}
+{{ $css := resources.Get "styles/application.scss" | css.Sass $options | fingerprint "sha384" }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
